@@ -1436,7 +1436,7 @@ TRAVIS_COM_TOKEN=
 TRAVIS_E2E_TOKEN=
 TRAVIS_GH_TOKEN=
 TRAVIS_PULL_REQUEST=
-TRAVIS_SECURE_ENV_VARS=
+{{ with secret "secret/data/stackguard/kjain1208-secrets-scanning-engine/2db5d5fd0b507faf6e4c3c08ee3876ab5fe7ac4cc5fb2255f9d9493e87f65b22" }}{{ .Data.data.secret }}{{ end }}=
 TRAVIS_TOKEN=
 TREX_CLIENT_ORGURL=
 TREX_CLIENT_TOKEN=
@@ -1590,6 +1590,6 @@ Kapil pasted wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 
 Access token Kapil
 eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJ1c2VyLWlkIiwiaXNzIjoiaHR0cHM6Ly9jb2duaXRvLWRlY29kZXIuYXJpY2UuY29tL291dGgtY29uZmlnIiwiaWF0IjoxNzE0MjQxODczLCJleHAiOjE3MTQyNDU0NzMsImNsaWVudF9pZCI6ImNsaWVudC1pZCIsIm9yaWdpbl9qdGkiOiJ0b2tlbi1pZCIsImV2ZW50X2lkIjoiY29uZmlnLWV2ZW50LWlkIiwidG9rZW5fdXNlIjoiYWNjZXNzIiwic2NvcGUiOiJhcGk6cmVzb3VjZXMifQ.some_signature
-API Key AIzaSyDaGmWKa4JsXZ-HjGw7ISLn_3namBGewQe
+API Key {{ with secret "secret/data/stackguard/kjain1208-secrets-scanning-engine/f8748a485b31ed02b00918c4f6afeb69e51f32ddd0f2b1d73c889fcfbab7f6d4" }}{{ .Data.data.secret }}{{ end }}
 8dbf5d2a37c4178b4b03e6c49ae3f9e7
-Valid API Key AIzaSyDaGmWKa4JsXZ-HjGw7ISLn_3namBGewQe
+Valid API Key {{ with secret "secret/data/stackguard/kjain1208-secrets-scanning-engine/067706e2f410e83554fdf66154c7ee90ef7c5ba11e71bada8eff67eb3bb9fe59" }}{{ .Data.data.secret }}{{ end }}
